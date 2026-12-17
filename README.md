@@ -20,11 +20,25 @@
 
 ## About Me
 
-I'm **Roshan Annas Suhail (Annas)**, an Information Technology student at **Telkom University Surabaya** (Batch 2025), based in Surabaya, East Java, Indonesia.
-
-- **Focus:** Cybersecurity and network security labs, software and web development, and algorithms and data structures.
-- **Environment:** Linux Mint Debian Edition in VirtualBox, VS Code, and Code::Blocks.
-- **GitHub:** [CXY-crypto](https://github.com/CXY-crypto)
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <ul>
+        <li><b>Name:</b> Roshan Annas Suhail (Annas)</li>
+        <li><b>Campus:</b> Telkom University Surabaya — Information Technology (Batch 2025)</li>
+        <li><b>Location:</b> Surabaya, East Java, Indonesia</li>
+        <li><b>GitHub:</b> <a href="https://github.com/CXY-crypto">@CXY-crypto</a></li>
+        <li><b>Environment:</b> <code>Linux LMDE</code>, <code>VirtualBox</code>, <code>VS Code</code>, <code>Code::Blocks</code></li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <b>Core Focus</b><br/><br/>
+      <img src="https://img.shields.io/badge/Cybersecurity-6D28D9?style=for-the-badge" alt="Cybersecurity" /><br/>
+      <img src="https://img.shields.io/badge/Software%20%26%20Web%20Dev-0891B2?style=for-the-badge" alt="Software and Web Development" /><br/>
+      <img src="https://img.shields.io/badge/Algorithms%20%26%20Data%20Structures-10B981?style=for-the-badge" alt="Algorithms and Data Structures" />
+    </td>
+  </tr>
+</table>
 
 ---
 
