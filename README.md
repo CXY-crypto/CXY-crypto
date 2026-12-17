@@ -162,6 +162,16 @@
 
 <br/>
 
+<div align="center">
+  <h3>Latest Public Repositories</h3>
+  <p><sub>AUTO-UPDATED VIA GITHUB ACTIONS</sub></p>
+</div>
+
+<!-- AUTO-PROJECTS:START -->
+<!-- AUTO-PROJECTS:END -->
+
+<br/>
+
 <details>
   <summary><b>Riset Akademik, Analisis Data &amp; Seminar</b> &nbsp;<sub>(klik untuk buka)</sub></summary>
   <br/>
