@@ -18,20 +18,13 @@
 
 ---
 
-## `>_ whoami`
+## About Me
 
-```yaml
-name: Roshan Annas Suhail (Annas)
-campus: Telkom University Surabaya — Information Technology (Batch 2025)
-location: Surabaya, East Java, Indonesia
-github_accounts:
-  profile: [https://github.com/CXY-crypto](https://github.com/CXY-crypto)
-focus:
-  - Cybersecurity & Network Security Labs
-  - Software & Web Development
-  - Algorithms & Data Structures
-environment: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
-```
+I'm **Roshan Annas Suhail (Annas)**, an Information Technology student at **Telkom University Surabaya** (Batch 2025), based in Surabaya, East Java, Indonesia.
+
+- **Focus:** Cybersecurity and network security labs, software and web development, and algorithms and data structures.
+- **Environment:** Linux Mint Debian Edition in VirtualBox, VS Code, and Code::Blocks.
+- **GitHub:** [CXY-crypto](https://github.com/CXY-crypto)
 
 ---
 
