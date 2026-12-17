@@ -168,6 +168,31 @@
 </div>
 
 <!-- AUTO-PROJECTS:START -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><sub>AUTO 01 &nbsp;&middot;&nbsp; UPDATED 18 DEC 2025</sub></p>
+      <h3 align="center"><a href="https://github.com/CXY-crypto/Timer-countdown-kelompok-">Timer-countdown-kelompok-</a></h3>
+      <p align="center">
+        <a href="https://github.com/CXY-crypto/Timer-countdown-kelompok-">
+          <img src="https://img.shields.io/badge/Source-GitHub-6D28D9?style=flat-square&labelColor=09090B&logo=github&logoColor=white" alt="GitHub" />
+        </a>
+        <img src="https://img.shields.io/badge/Go-0891B2?style=flat-square&labelColor=09090B" alt="Go" />
+      </p>
+      <p align="left"><i>Belum ada deskripsi repositori.</i></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><sub>AUTO 02 &nbsp;&middot;&nbsp; UPDATED 02 SEP 2025</sub></p>
+      <h3 align="center"><a href="https://github.com/CXY-crypto/romantic-website">romantic-website</a></h3>
+      <p align="center">
+        <a href="https://github.com/CXY-crypto/romantic-website">
+          <img src="https://img.shields.io/badge/Source-GitHub-6D28D9?style=flat-square&labelColor=09090B&logo=github&logoColor=white" alt="GitHub" />
+        </a>
+      </p>
+      <p align="left"><i>Belum ada deskripsi repositori.</i></p>
+    </td>
+  </tr>
+</table>
 <!-- AUTO-PROJECTS:END -->
 
 <br/>
