@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="168" viewBox="0 0 360 168" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="bar-clip-dark">
+      <rect x="24" y="48" width="312" height="9" rx="4.5" ry="4.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="359" height="167" rx="11.5" fill="#09090B" stroke="#4C1D95" stroke-width="1"/>
+  <text x="24" y="34" fill="#C084FC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="17" font-weight="700">Most Used Languages</text>
+  <g clip-path="url(#bar-clip-dark)">
+    <rect x="24" y="48" width="312" height="9" fill="#1E293B"/>
+    <rect x="24.00" y="48" width="312.00" height="9" fill="#00ADD8"/>
+  </g>
+  <circle cx="29" cy="74" r="4.5" fill="#00ADD8"/>
+  <text x="39" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11.5"><tspan fill="#E2E8F0" font-weight="600">Go</tspan> <tspan fill="#94A3B8">100.00%</tspan></text>
+</svg>
