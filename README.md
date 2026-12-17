@@ -162,41 +162,6 @@
 
 <br/>
 
-<div align="center">
-  <h3>Latest Public Repositories</h3>
-  <p><sub>AUTO-UPDATED VIA GITHUB ACTIONS</sub></p>
-</div>
-
-<!-- AUTO-PROJECTS:START -->
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center"><sub>AUTO 01 &nbsp;&middot;&nbsp; UPDATED 18 DEC 2025</sub></p>
-      <h3 align="center"><a href="https://github.com/CXY-crypto/Timer-countdown-kelompok-">Timer-countdown-kelompok-</a></h3>
-      <p align="center">
-        <a href="https://github.com/CXY-crypto/Timer-countdown-kelompok-">
-          <img src="https://img.shields.io/badge/Source-GitHub-6D28D9?style=flat-square&labelColor=09090B&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-        <img src="https://img.shields.io/badge/Go-0891B2?style=flat-square&labelColor=09090B" alt="Go" />
-      </p>
-      <p align="left"><i>Belum ada deskripsi repositori.</i></p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><sub>AUTO 02 &nbsp;&middot;&nbsp; UPDATED 02 SEP 2025</sub></p>
-      <h3 align="center"><a href="https://github.com/CXY-crypto/romantic-website">romantic-website</a></h3>
-      <p align="center">
-        <a href="https://github.com/CXY-crypto/romantic-website">
-          <img src="https://img.shields.io/badge/Source-GitHub-6D28D9?style=flat-square&labelColor=09090B&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-      </p>
-      <p align="left"><i>Belum ada deskripsi repositori.</i></p>
-    </td>
-  </tr>
-</table>
-<!-- AUTO-PROJECTS:END -->
-
-<br/>
-
 <details>
   <summary><b>Riset Akademik, Analisis Data &amp; Seminar</b> &nbsp;<sub>(klik untuk buka)</sub></summary>
   <br/>
@@ -281,9 +246,9 @@
     </picture>
     &nbsp;&nbsp;
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CXY-crypto&layout=compact&langs_count=8&theme=tokyonight&bg_color=09090B&border_color=4C1D95&title_color=C084FC&text_color=E2E8F0&border_radius=12" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CXY-crypto&layout=compact&langs_count=8&theme=default&bg_color=FFFFFF&border_color=DDD6FE&title_color=4C1D95&text_color=0F172A&border_radius=12" />
-      <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CXY-crypto&layout=compact&langs_count=8&theme=default&bg_color=FFFFFF&border_color=DDD6FE&title_color=4C1D95&text_color=0F172A&border_radius=12" alt="Top Languages" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CXY-crypto/CXY-crypto/main/assets/top-langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CXY-crypto/CXY-crypto/main/assets/top-langs-light.svg" />
+      <img height="168" src="https://raw.githubusercontent.com/CXY-crypto/CXY-crypto/main/assets/top-langs-light.svg" alt="Most Used Languages" />
     </picture>
   </p>
 
