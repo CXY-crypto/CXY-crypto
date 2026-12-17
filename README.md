@@ -1,19 +1,18 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0B2E,50:6D28D9,100:0891B2&height=210&section=header&text=Hi%2C%20I%27m%20Annas&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Information%20Technology%20Student%20%7C%20Cybersecurity%20%26%20Software%20Dev&descSize=16&descAlignY=58&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0B2E,50:6D28D9,100:0891B2&height=120&section=header" alt="Header Banner" />
 
-  <a href="https://github.com/CXY-crypto">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=C084FC&center=true&vCenter=true&width=650&height=45&lines=IT+Student+%40+Telkom+University+Surabaya;Cybersecurity+%26+Web+Development+Enthusiast;Go+%7C+C%2B%2B+%7C+Python+%7C+Linux+Labs" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&height=45&lines=IT+Student+%40+Telkom+University+Surabaya;Cybersecurity+%26+Web+Development+Enthusiast;Go+%7C+C%2B%2B+%7C+Python+%7C+Linux+Labs" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&height=45&lines=IT+Student+%40+Telkom+University+Surabaya;Cybersecurity+%26+Web+Development+Enthusiast;Go+%7C+C%2B%2B+%7C+Python+%7C+Linux+Labs" alt="Typing Animation" />
-    </picture>
-  </a>
+  <h1>Hi, I'm Annas</h1>
+  <p><strong>Information Technology Student @ Telkom University Surabaya | Cybersecurity &amp; Software Dev</strong></p>
+
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&height=42&lines=IT+Student+%40+Telkom+University+Surabaya;Cybersecurity+%26+Software+Dev+Enthusiast;Go+%7C+C%2B%2B+%7C+Python+%7C+Linux+Labs" alt="Typing Animation" />
+  </p>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=CXY-crypto&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge" alt="Profile Views" />
     <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Dev-6D28D9?style=for-the-badge" alt="Focus" />
     <img src="https://img.shields.io/badge/Location-Surabaya%2C%20ID-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Learn-10B981?style=for-the-badge" alt="Status" />
+    <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-10B981?style=for-the-badge" alt="Status" />
   </p>
 </div>
 
@@ -26,47 +25,40 @@ name: Roshan Annas Suhail (Annas)
 campus: Telkom University Surabaya — Information Technology (Batch 2025)
 location: Surabaya, East Java, Indonesia
 github_accounts:
-  main: [https://github.com/CXY-crypto](https://github.com/CXY-crypto)
-  projects: [https://github.com/Gyvira](https://github.com/Gyvira)
+  profile: [https://github.com/CXY-crypto](https://github.com/CXY-crypto)
 focus:
   - Cybersecurity & Network Security Labs
   - Software & Web Development
   - Algorithms & Data Structures
-daily_env: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
+environment: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
 ```
-
-### Currently Exploring
-- Strengthening core **Data Structures** in C++ (Multi-Linked Lists & relational scheduling) and clean algorithmic patterns in **Go**.
-- Building full-stack Python web apps with **Flask**, **HTML/CSS/JS**, and media processing tools (**yt-dlp** & **FFmpeg**).
-- Practicing **Linux system administration** and securing DNS services (**BIND9 & DNSSEC**) inside isolated VM labs.
-- Working toward careers in **Cybersecurity** and **Software / Web Development**.
 
 ---
 
-## Featured Projects & Labs
+## Portfolio &amp; Coursework (2025 – 2026)
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Employee Shift Scheduling (MLL)</h3>
+      <h3 align="center">Data Kerja Pegawai (MLL)</h3>
       <p align="center">
         <a href="https://github.com/Gyvira/Struktuk-Data">
           <img src="https://img.shields.io/badge/Repo-Struktuk--Data-6D28D9?style=flat-square&logo=github&logoColor=white" alt="Struktuk-Data" />
         </a>
         <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-        <img src="https://img.shields.io/badge/Status-Public%20Repo-10B981?style=flat-square" alt="Public Repo" />
+        <img src="https://img.shields.io/badge/Struktur%20Data-10B981?style=flat-square" alt="Struktur Data" />
       </p>
-      <p>Employee shift scheduling application built with a <b>Multi-Linked List (MLL Model 2)</b> data structure featuring relational CRUD operations, shift load recaps, and search queries.</p>
+      <p>Aplikasi konsol penjadwalan shift pegawai menggunakan <b>Multi-Linked List (MLL Model 2)</b> — <i>parent doubly linked list</i>, <i>child singly linked list</i>, dan <i>relation list</i> (<code>toShift</code>) dengan menu 0–10 termasuk CRUD relasi, pencarian, dan rekap beban shift.</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">TikTok Media Downloader</h3>
+      <h3 align="center">TikTok Video &amp; Audio Downloader</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Flask-1F2937?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
         <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-        <img src="https://img.shields.io/badge/Type-Team%20Project-0891B2?style=flat-square" alt="Team Project" />
+        <img src="https://img.shields.io/badge/Sistem%20Multimedia-0891B2?style=flat-square" alt="Sistem Multimedia" />
       </p>
-      <p>Full-stack web application using <b>Flask</b>, <b>yt-dlp</b>, and <b>FFmpeg</b> for video/audio downloads, applying Multimedia Systems concepts: acquisition, compression, distribution, and security.</p>
+      <p>Aplikasi web tim dengan <b>Flask</b>, <b>Tailwind CSS</b>, <b>yt-dlp</b>, <b>FFmpeg</b>, dan <b>curl_cffi</b> untuk unduh video tanpa watermark &amp; konversi MP3, mencakup ekstraksi metadata, transcoding, transfer berbasis memori, dan <i>rate limiting</i>.</p>
     </td>
   </tr>
   <tr>
@@ -75,9 +67,9 @@ daily_env: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
       <p align="center">
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
         <img src="https://img.shields.io/badge/CLI-181717?style=flat-square&logo=gnubash&logoColor=white" alt="CLI" />
-        <img src="https://img.shields.io/badge/Course-Alpro-475569?style=flat-square" alt="Coursework" />
+        <img src="https://img.shields.io/badge/Alpro-475569?style=flat-square" alt="Alpro" />
       </p>
-      <p>Command-line catalog manager using <i>static arrays</i> and <i>structs</i> with CRUD operations, <i>Selection &amp; Insertion Sort</i>, and <i>Sequential &amp; Binary Search</i>.</p>
+      <p>Program CLI berbahasa Go untuk Tugas Besar Algoritma &amp; Pemrograman berbasis <i>static array</i> &amp; <i>struct</i>, lengkap dengan CRUD, <i>Selection &amp; Insertion Sort</i>, serta <i>Sequential &amp; Binary Search</i>.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">DNS &amp; DNSSEC Server Lab</h3>
@@ -86,50 +78,63 @@ daily_env: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
         <img src="https://img.shields.io/badge/BIND9-6D28D9?style=flat-square" alt="BIND9" />
         <img src="https://img.shields.io/badge/DNSSEC-0891B2?style=flat-square" alt="DNSSEC" />
       </p>
-      <p>Configured a local DNS server with <code>A</code>, <code>CNAME</code>, and <code>MX</code> records alongside DNSSEC key signing and verification (<code>dig +dnssec</code>) in a VirtualBox VM.</p>
+      <p>Praktikum konfigurasi DNS server lokal dengan record <code>A</code>, <code>CNAME</code>, dan <code>MX</code>, dilanjutkan pembuatan kunci, penandatanganan zona, serta verifikasi <b>DNSSEC</b> (<code>dig +dnssec</code>) pada VirtualBox.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Surabaya City</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Prototype-475569?style=flat-square" alt="Prototype" />
+      </p>
+      <p>Purwarupa situs web pariwisata Kota Surabaya sebagai bagian dari latihan pengembangan tampilan antarmuka web dasar.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">DAURLY — Recycling Ecosystem</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/KPTI-0891B2?style=flat-square" alt="KPTI" />
+        <img src="https://img.shields.io/badge/Role-BizDev%20%26%20Marketing-6D28D9?style=flat-square" alt="Role" />
+        <img src="https://img.shields.io/badge/Concept%20%26%20Pitch-10B981?style=flat-square" alt="Concept" />
+      </p>
+      <p>Konsep platform portal web PWA untuk daur ulang sampah berbasis gamifikasi &amp; poin reward di Surabaya. Peran saya: <b>Business Development &amp; Marketing Manager</b> serta penyampaian pitch produk digital.</p>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><strong>More Coursework, Research &amp; Seminar Highlights</strong> (click to expand)</summary>
+  <summary><strong>Riset Akademik, Analisis Data &amp; Seminar (klik untuk buka)</strong></summary>
   <ul>
-    <li><b>Seminar (Nov 2026):</b> Participant at <i>[HiColleagues] Tech Deep Dive Series Vol 10 — Building a Custom CI/CD for Go</i>.</li>
-    <li><b>Statistical Analysis Poster (Jun 2026):</b> Descriptive analysis &amp; visualizations (histograms, scatter plots, QQ plots) evaluating 815 vehicle records.</li>
-    <li><b>Quantitative Research (Apr 2026):</b> End-User Computing Satisfaction (EUCS) survey report analyzing 23 Instagram users in class IT 08-01.</li>
-    <li><b>Technical Study (Mar 2026):</b> Infrastructure analysis of cloud computing and AI scalability at Bukalapak.</li>
+    <li><b>Seminar (Nov 2026):</b> Peserta <i>[HiColleagues] Tech Deep Dive Series Vol 10 — Building a Custom CI/CD for Go</i>.</li>
+    <li><b>Poster Analisis Statistik A4 (Jun 2026):</b> Evaluasi 815 data kendaraan (Harga, Tahun, Jarak Tempuh) menggunakan histogram, <i>scatter plot</i>, <i>QQ plot</i>, dan statistik deskriptif.</li>
+    <li><b>Riset Kuantitatif EUCS (Apr 2026):</b> Laporan survei kepuasan pengguna Instagram terhadap 23 mahasiswa kelas IT 08-01.</li>
+    <li><b>Studi Infrastruktur Cloud &amp; AI (Mar 2026):</b> Laporan analisis skalabilitas <i>cloud computing</i> dan AI pada Bukalapak.</li>
   </ul>
 </details>
 
 ---
 
-## Tech Stack & Tools
+## Tech Stack &amp; Tools
 
 <div align="center">
   <h4>Languages</h4>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,cpp,python,html,css,js&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,cpp,python,html,css,js&theme=light" />
-    <img src="https://skillicons.dev/icons?i=go,cpp,python,html,css,js&theme=light" alt="Languages" />
-  </picture>
-
-  <br/><br/>
+  <p>
+    <img src="https://skillicons.dev/icons?i=go,cpp,python,html,css,js" alt="Languages" />
+  </p>
 
   <h4>Frameworks, OS &amp; Developer Tools</h4>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask,linux,vscode,git,github,figma&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flask,linux,vscode,git,github,figma&theme=light" />
-    <img src="https://skillicons.dev/icons?i=flask,linux,vscode,git,github,figma&theme=light" alt="Frameworks, OS and Tools" />
-  </picture>
+  <p>
+    <img src="https://skillicons.dev/icons?i=flask,tailwind,linux,vscode,git,github,figma" alt="Frameworks, OS and Tools" />
+  </p>
 
-  <br/><br/>
-
-  <h4>Additional Environment &amp; Utilities</h4>
+  <h4>Lab &amp; Project Utilities</h4>
   <p>
     <img src="https://img.shields.io/badge/VM-VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
     <img src="https://img.shields.io/badge/IDE-Code%3A%3ABlocks-2C3E50?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Code::Blocks" />
     <img src="https://img.shields.io/badge/Media-yt--dlp-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="yt-dlp" />
     <img src="https://img.shields.io/badge/Media-FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+    <img src="https://img.shields.io/badge/HTTP-curl__cffi-475569?style=for-the-badge" alt="curl_cffi" />
     <img src="https://img.shields.io/badge/Lab-BIND9%20%2F%20DNSSEC-6D28D9?style=for-the-badge&logo=linux&logoColor=white" alt="BIND9 and DNSSEC" />
   </p>
 </div>
@@ -141,9 +146,9 @@ daily_env: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
 <div align="center">
   <p>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CXY-crypto&show_icons=true&include_all_commits=true&theme=tokyonight&bg_color=0D1117&border_color=6D28D9&title_color=A855F7&icon_color=38BDF8&text_color=E2E8F0&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=CXY-crypto&show_icons=true&include_all_commits=true&theme=default&bg_color=FFFFFF&border_color=C4B5FD&title_color=6D28D9&icon_color=0891B2&text_color=1E293B&border_radius=10" />
-      <img height="165" src="https://github-readme-stats.vercel.app/api?username=CXY-crypto&show_icons=true&include_all_commits=true&theme=default&bg_color=FFFFFF&border_color=C4B5FD&title_color=6D28D9&icon_color=0891B2&text_color=1E293B&border_radius=10" alt="GitHub Stats" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CXY-crypto&show_icons=true&theme=tokyonight&bg_color=0D1117&border_color=6D28D9&title_color=A855F7&icon_color=38BDF8&text_color=E2E8F0&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=CXY-crypto&show_icons=true&theme=default&bg_color=FFFFFF&border_color=C4B5FD&title_color=6D28D9&icon_color=0891B2&text_color=1E293B&border_radius=10" />
+      <img height="165" src="https://github-readme-stats.vercel.app/api?username=CXY-crypto&show_icons=true&theme=default&bg_color=FFFFFF&border_color=C4B5FD&title_color=6D28D9&icon_color=0891B2&text_color=1E293B&border_radius=10" alt="GitHub Stats" />
     </picture>
     &nbsp;
     <picture>
@@ -160,14 +165,6 @@ daily_env: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
       <img height="165" src="https://streak-stats.demolab.com/?user=CXY-crypto&border_radius=10&background=FFFFFF&border=C4B5FD&stroke=E2E8F0&ring=7C3AED&fire=0891B2&currStreakNum=1E293B&sideNums=334155&currStreakLabel=7C3AED&sideLabels=475569&dates=64748B" alt="GitHub Streak" />
     </picture>
   </p>
-
-  <p>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CXY-crypto&theme=tokyo-night&bg_color=0D1117&color=E2E8F0&line=7C3AED&point=38BDF8&area=true&area_color=6D28D9&hide_border=false&radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CXY-crypto&theme=github-compact&bg_color=FFFFFF&color=1E293B&line=6D28D9&point=0891B2&area=true&area_color=C4B5FD&hide_border=false&radius=10" />
-      <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=CXY-crypto&theme=github-compact&bg_color=FFFFFF&color=1E293B&line=6D28D9&point=0891B2&area=true&area_color=C4B5FD&hide_border=false&radius=10" alt="Activity Graph" />
-    </picture>
-  </p>
 </div>
 
 ---
@@ -181,8 +178,6 @@ daily_env: Linux Mint Debian Edition (VirtualBox), VS Code & Code::Blocks
   <a href="https://github.com/CXY-crypto">
     <img src="https://img.shields.io/badge/GitHub-CXY--crypto-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub CXY-crypto" />
   </a>
-  <a href="https://github.com/Gyvira">
-    <img src="https://img.shields.io/badge/GitHub-Gyvira-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Gyvira" />
   </a>
 </div>
 
