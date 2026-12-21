@@ -8,8 +8,11 @@
   <text x="24" y="34" fill="#C084FC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="17" font-weight="700">Most Used Languages</text>
   <g clip-path="url(#bar-clip-dark)">
     <rect x="24" y="48" width="312" height="9" fill="#1E293B"/>
-    <rect x="24.00" y="48" width="312.00" height="9" fill="#00ADD8"/>
+    <rect x="24.00" y="48" width="260.27" height="9" fill="#E34C26"/>
+    <rect x="284.27" y="48" width="51.73" height="9" fill="#00ADD8"/>
   </g>
-  <circle cx="29" cy="74" r="4.5" fill="#00ADD8"/>
-  <text x="39" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11.5"><tspan fill="#E2E8F0" font-weight="600">Go</tspan> <tspan fill="#94A3B8">100.00%</tspan></text>
+  <circle cx="29" cy="74" r="4.5" fill="#E34C26"/>
+  <text x="39" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11.5"><tspan fill="#E2E8F0" font-weight="600">HTML</tspan> <tspan fill="#94A3B8">83.42%</tspan></text>
+  <circle cx="193" cy="74" r="4.5" fill="#00ADD8"/>
+  <text x="203" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11.5"><tspan fill="#E2E8F0" font-weight="600">Go</tspan> <tspan fill="#94A3B8">16.58%</tspan></text>
 </svg>
