@@ -2,7 +2,7 @@ name: Auto Update GitHub Analytics
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -25,10 +25,15 @@ jobs:
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_projects.py
+        continue-on-error: true
+      - name: Update public repositories
+        run: python scripts/update_public_repos.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/top-langs-dark.svg assets/top-langs-light.svg
-          git diff --cached --quiet || (git commit -m "chore: auto-update top languages chart" && git push)
+          git add assets/top-langs-dark.svg assets/top-langs-light.svg README.md
+          git diff --cached --quiet || (git commit -m "chore: auto-update profile data" && git push)
