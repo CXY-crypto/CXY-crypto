@@ -185,15 +185,14 @@
 
 ---
 
-## Recent public repositories
+## Selected public repositories
 
-Updated periodically from public GitHub repositories.
+Selected projects are refreshed periodically from GitHub.
 
 <!-- PUBLIC_REPOS:START -->
 <ul>
 <li><a href="https://github.com/CXY-crypto/obsidian-backup-check">obsidian-backup-check</a> <small>(HTML · pushed 2026-12-21)</small></li>
 <li><a href="https://github.com/CXY-crypto/Timer-countdown-kelompok-">Timer-countdown-kelompok-</a> <small>(Go · pushed 2025-12-18)</small></li>
-<li><a href="https://github.com/CXY-crypto/romantic-website">romantic-website</a> <small>(pushed 2025-09-02)</small></li>
 </ul>
 <!-- PUBLIC_REPOS:END -->
 
